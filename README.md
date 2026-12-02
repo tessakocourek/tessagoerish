@@ -1,4 +1,4 @@
-# Hi, I'm Tessa Goerish!
+# Hi, I'm Tessa Kocourek!
 
 I'm a biomedical data and bioinformatics developer focused on computational biology, immune repertoire analysis, and applied machine learning for biological data.
 
